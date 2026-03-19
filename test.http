@@ -1,0 +1,7 @@
+POST http://localhost:1337/api/auth/local
+Content-Type: application/json
+
+{
+    "identifier": "castravetdragos@gmail.com",
+    "password": "Dragos1999"
+}

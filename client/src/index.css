@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+
+
+.RadGradient {
+  background-image:url("/public/Background2.png");
+}
+
+.LineGradient
+{
+  background-image:url("public/Background1.png");
+}
+
+.Image{
+  background-image: url("/public/Background1.png");
+}
+.PaymentCard-bg{
+  background-image: url("/public/Background1.png");
+}
+
+body {
+  background-color: whitesmoke;
+}
+.carCardBtnHover
+{
+  background-color: #1D4ED8;
+}
+.carCardBtnHover:hover
+{
+  background-color: #2563eb;;
+}
+:root {
+  /* Header */
+  --HeaderlogoColor: #2563eb;
+  --HeaderLogoFontSize: 32px;
+  --HeaderlogoFontWeight: 700;
+
+  --HeaderZIndex: 1000;
+  --HeaderPaddingY: 1.5rem;
+
+  --HeaderShadowEnable: 0 4px 6px -1px rgb(0 0 0 / 0.1),
+                        0 2px 4px -1px rgb(0 0 0 / 0.06);
+
+  --HeaderbgColor: white;
+  --paddingLeft: 3.75rem;
+
+  --HeaderBurgerColor: #4b5563;
+  --HeaderBurgerMenuColor: #9CA3AF;
+  --HeaderBurgerBgColor: #4b5563;
+  --HeaderIconSize:44px;
+  --HeaderIconPadding: 10px;
+  /*PickDrop*/
+  --PickDropbgColor:white;
+  --PickDropShadow: 0 4px 6px -1px rgb(0 0 0 / 0.1),
+                        0 2px 4px -1px rgb(0 0 0 / 0.06);
+  /*Category name FontSize*/
+  --CategoryfontSize:20px;
+  --CategoryTextColor:#9CA3AF;
+  --CategoryFontWeight:600;
+  /*Car Cards*/
+  --CarCardbg:white;
+  --CarBtntxtColor:white;
+  /*FilterContainerBackground*/
+  --FilterbgColor:white;   
+  /*Detail info background Color*/
+  --DetailInfoBg:white;           
+  /*Reviews Background Color*/
+  --ReviewsBgColor:white;    
+  /*Payment Container BgColor*/
+  --PaymentBgColor:white;    
+  /*Footer*/
+  --FooterLogoColor:var(--HeaderlogoColor);
+  --FooterLogoFontSize: var(--HeaderLogoFontSize);
+  --FooterLogoFontWeight: var(--HeaderlogoFontWeight);
+  --FooterbgColor:white;
+
+  --FooterDescriptionColor:#9298a2;
+  --FooterDescriptionFontSize:16px;
+
+  --FooterHeadersColor:black;
+  --FooterHeadersFontSize:20px;
+  --FooterHeadersFontWeight:600;
+  --FooterHeadersMarginBottom:2.5rem;
+  --FooterColumnsParagraphColor:#6b7280;
+}
+.dark {
+  --HeaderbgColor: #1f2937; /* gray-800 */
+  --PickDropbgColor: #1f2937;
+  --CarCardbg: #1f2937;
+  --FilterbgColor: #1f2937;
+  --DetailInfoBg: #1f2937;
+  --ReviewsBgColor: #1f2937;
+  --PaymentBgColor: #1f2937;
+
+  --HeaderLogoColor: #60a5fa; /* light blue */
+  --FooterHeadersColor: #f3f4f6; /* light gray text */
+  --FooterbgColor:#1f2937;
+}
+
